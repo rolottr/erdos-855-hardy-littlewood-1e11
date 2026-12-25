@@ -1,0 +1,47 @@
+{
+  "problem": 855,
+  "conjecture": "Second Hardy-Littlewood: pi(x + y) <= pi(x) + pi(y) for integers x, y >= 2",
+  "X": 100000000000,
+  "pi_X": 4118054813,
+  "full_pair_verification": {
+    "domain": "all integer pairs 2 <= y <= x with x + y <= 100,000,000,000",
+    "prior_literature_bound": "Axler (arXiv:1909.12625, Prop. 2.4): x + y <= 39,708,229,123",
+    "beat_factor_vs_axler": 2.518,
+    "beat_factor_vs_report_855": 1000.0,
+    "violations": 0,
+    "engine_a": {
+      "method": "Wheel-30 segmented sieve (2 forward halves) + 165-step prime-index diameter ladder (y<=100002) + 1185-step B=2000/100000 bucket ladder (100000<=y<=5e10)",
+      "pi_X": 4118054813,
+      "coarse_100k_xor": "77701138c756c6b0",
+      "coarse_100k_sum": "fdbc8d37d44e7364",
+      "small_steps": 165,
+      "small_viols": 0,
+      "tight_fail": 0,
+      "large_steps": 1185,
+      "large_fail": 0,
+      "min_large_slack": 880,
+      "wall_seconds": 357.720
+    },
+    "engine_b": {
+      "method": "Wheel-6 segmented sieve (4 reverse chunks) + 185-step prime-index diameter ladder (stride 1/5/7) + 1279-step B=2500/100000 bucket ladder",
+      "pi_X": 4118054813,
+      "coarse_100k_xor": "77701138c756c6b0",
+      "coarse_100k_sum": "fdbc8d37d44e7364",
+      "small_steps": 185,
+      "small_viols": 0,
+      "tight_fail": 0,
+      "large_steps": 1279,
+      "large_fail": 0,
+      "min_large_slack": 803,
+      "wall_seconds": 338.684
+    }
+  },
+  "six_width_maxima": [
+    {"y": 1731, "pi_y": 269, "max_to_1e8": 220, "x_to_1e8": 1970, "max_to_1e11": 220, "x_to_1e11": 1970, "deficit_to_1e11": 49, "max_hi_1e8_to_1e11": 128, "x_hi": 462386588},
+    {"y": 3159, "pi_y": 446, "max_to_1e8": 377, "x_to_1e8": 3202, "max_to_1e11": 377, "x_to_1e11": 3202, "deficit_to_1e11": 69, "max_hi_1e8_to_1e11": 213, "x_hi": 114626878},
+    {"y": 4333, "pi_y": 591, "max_to_1e8": 492, "x_to_1e8": 4420, "max_to_1e11": 492, "x_to_1e11": 4420, "deficit_to_1e11": 99, "max_hi_1e8_to_1e11": 286, "x_hi": 114626874},
+    {"y": 10000, "pi_y": 1229, "max_to_1e8": 1035, "x_to_1e8": 10029, "max_to_1e11": 1035, "x_to_1e11": 10029, "deficit_to_1e11": 194, "max_hi_1e8_to_1e11": 611, "x_hi": 114621207},
+    {"y": 100000, "pi_y": 9592, "max_to_1e8": 8397, "x_to_1e8": 100041, "max_to_1e11": 8397, "x_to_1e11": 100041, "deficit_to_1e11": 1195, "max_hi_1e8_to_1e11": 5540, "x_hi": 102240811},
+    {"y": 1000000, "pi_y": 78498, "max_to_1e8": 70437, "x_to_1e8": 1000113, "max_to_1e11": 70437, "x_to_1e11": 1000113, "deficit_to_1e11": 8061, "max_hi_1e8_to_1e11": 54453, "x_hi": 101848017}
+  ]
+}

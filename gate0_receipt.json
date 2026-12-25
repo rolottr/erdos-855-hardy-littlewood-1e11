@@ -1,0 +1,13 @@
+{
+  "exit_code": 0,
+  "mem_limit": "2G",
+  "script": "verify.py",
+  "script_sha256": "de5c959ab01492156bd5cfa525cfeb8d45c90845dee96635525d6ea5d1d3e547",
+  "status": "pass",
+  "stdout_bytes": 129,
+  "stdout_sha256": "7bfbe9c2a803be9fe20ac333a48ce3009c084587f5831308c90647e9febefe2f",
+  "stdout_tail": "VERIFIED_OK X=100000000000 pi_X=4118054813 viols=0 CXOR=77701138c756c6b0 CSUM=fdbc8d37d44e7364 all_6_widths_and_hi_windows_exact\n",
+  "stdout_truncated": false,
+  "timeout_seconds": 10.0,
+  "wall_seconds": 0.087
+}
